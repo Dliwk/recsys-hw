@@ -1,0 +1,11 @@
+data/
+.venv/
+.cache/
+__pycache__/
+.ipynb_checkpoints/
+*.py[cod]
+*.np[yz]
+*.pkl
+*.joblib
+*.gz
+experiments.html
